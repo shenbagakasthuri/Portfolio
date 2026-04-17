@@ -1,0 +1,44 @@
+/* Contact.css */
+.contact {
+  padding: 100px;
+  text-align: center;
+  background: #83afe2;
+  color: white;
+  padding-top: 10%;
+  background-image: url("https://images.pexels.com/photos/6214968/pexels-photo-6214968.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2");
+  
+
+
+
+}
+
+.contact h2 {
+  font-size: 40px;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact button {
+  background: #ffcc00;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.contact button:hover {
+  background: #ff9900;
+}
